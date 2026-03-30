@@ -1,45 +1,42 @@
 ---
 name: generate-image
-description: Generate images using the genieus-generate-image CLI. Use when creating images, product photos, starting frames, or editing images with Gemini models (gemini-2.5-flash-image, gemini-3-pro-image-preview).
+description: Generate images using the generate-image CLI. Use when creating images,
+  product photos, starting frames, or editing images with Gemini models (gemini-2.5-flash-image,
+  gemini-3-pro-image-preview).
 user-invocable: true
 slug: generate-image
-tagline: "AI product photos. Any product. Seconds."
+tagline: AI product photos. Any product. Seconds.
 category: image
-icon: "🖼"
+icon: 🖼
 keywords:
-  - product photos
-  - AI image generation
-  - gemini image API
-  - product photography AI
-  - image editing AI
+- product photos
+- AI image generation
+- gemini image API
+- product photography AI
+- image editing AI
 stats:
-  - value: "4"
-    label: "Variants per run"
-  - value: "<20s"
-    label: "Generation time"
-  - value: "Free"
-    label: "No card needed"
+- value: '4'
+  label: Variants per run
+- value: <20s
+  label: Generation time
+- value: Free
+  label: No card needed
 faq:
-  - q: "What models does it support?"
-    a: "Gemini 2.5 Flash Image and Gemini 3 Pro Image Preview."
-  - q: "Can I use reference images?"
-    a: "Yes — pass reference images as input for style transfer, editing, or composition guidance."
-  - q: "How many image variants can I generate?"
-    a: "Up to 4 variants per run with a single prompt."
+- q: What models does it support?
+  a: Gemini 2.5 Flash Image and Gemini 3 Pro Image Preview.
+- q: Can I use reference images?
+  a: Yes — pass reference images as input for style transfer, editing, or composition
+    guidance.
+- q: How many image variants can I generate?
+  a: Up to 4 variants per run with a single prompt.
 install:
-  skillsmp_url: "https://skillsmp.com/skill/generate-image"
-  github_url: "https://github.com/genieus/genieus-skills/tree/main/skills/generate-image"
+  skillsmp_url: https://skillsmp.com/skill/generate-image
+  github_url: https://github.com/genieus/genieus-skills/tree/main/skills/generate-image
 ---
 
-# genieus-generate-image CLI
+# generate-image CLI
 
 Generate images using Gemini's Nano Banana model series. The CLI handles API calls, reference image loading, multi-variant generation, and JSON output.
-
-## Prerequisites
-
-- **Python 3.12+**
-- `pip install genieus-creative-tools`
-- `GOOGLE_API_KEY` environment variable set (get from [Google Cloud Console](https://console.cloud.google.com/))
 
 ## When to Use This Skill
 
@@ -51,7 +48,7 @@ Generate images using Gemini's Nano Banana model series. The CLI handles API cal
 ## CLI Usage
 
 ```bash
-genieus-generate-image \
+generate-image \
   --provider google \
   --model <model-id> \
   --prompt "your prompt" \
@@ -121,7 +118,7 @@ All output goes to **stdout** as JSON. Progress messages go to **stderr**.
 | `0` | Success |
 | `1` | Generation failed (content_policy, timeout, quota_exceeded, etc.) |
 | `2` | Invalid provider or model |
-| `3` | Connection error |
+| `3` | Proxy unreachable |
 
 ## Error Handling
 
@@ -132,14 +129,14 @@ All output goes to **stdout** as JSON. Progress messages go to **stderr**.
 | `timeout` | Generation took too long | Retry |
 | `quota_exceeded` | Rate limit hit | Wait 30s, retry |
 | `invalid_image` | Bad reference image | Check image format/path |
-| `connection_error` | API unreachable | Check network/API key, retry |
+| `proxy_unreachable` | GenAI proxy is down | Cannot proceed, skip generation |
 
 ## Examples
 
 ### Text-to-image (Flash, fast)
 
 ```bash
-genieus-generate-image \
+generate-image \
   --provider google \
   --model gemini-2.5-flash-image \
   --prompt "A photorealistic close-up of a ceramic coffee mug on a concrete surface, soft studio lighting" \
@@ -150,7 +147,7 @@ genieus-generate-image \
 ### With product references (Pro, high quality)
 
 ```bash
-genieus-generate-image \
+generate-image \
   --provider google \
   --model gemini-3-pro-image-preview \
   --prompt "A creator holds the product naturally, casual selfie style, warm indoor lighting" \
@@ -164,7 +161,7 @@ genieus-generate-image \
 ### Multi-variant generation
 
 ```bash
-genieus-generate-image \
+generate-image \
   --provider google \
   --model gemini-3-pro-image-preview \
   --prompt "UGC-style starting frame with product" \
