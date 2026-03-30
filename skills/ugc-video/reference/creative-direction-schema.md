@@ -28,7 +28,7 @@ The creative direction defines the vision for a UGC video — who the creator is
   },
   "productionFeel": {
     "setting": "Where is this filmed? e.g. 'Creator's bathroom mirror, morning routine vibes'",
-    "cameraStyle": "e.g. Handheld selfie | Propped phone | Walk and talk | POV",
+    "cameraStyle": "e.g. Intimate close-up | Steady direct-to-camera | Dynamic movement | POV | Over-the-shoulder",
     "lightingFeel": "e.g. Natural window light | Ring light glow | Golden hour outdoor",
     "productPlacement": "How does the product appear? e.g. 'Used casually, not staged or hero-lit'",
     "authenticityNotes": "What must feel imperfect or unpolished to stay UGC-native?"

@@ -16,7 +16,12 @@
       "skills": [
         "./skills/generate-image",
         "./skills/generate-video",
-        "./skills/ugc-video"
+        "./skills/ugc-video",
+        "./skills/tiktok-hook-generator",
+        "./skills/tiktok-creative-testing",
+        "./skills/tiktok-ad-script-generator",
+        "./skills/ugc-creator-script-builder",
+        "./skills/trading"
       ]
     }
   ]

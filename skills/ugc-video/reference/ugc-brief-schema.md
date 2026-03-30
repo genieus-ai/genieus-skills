@@ -46,9 +46,9 @@ The UGC brief translates creative direction into actionable production parameter
 
 | Length | Best for | Note |
 |-------|---------|------|
-| 15s | **Default UGC pipeline output** | Single Kling clip covers full 3-beat structure (Hook → Build → Payoff) |
+| 12s | **Default UGC pipeline output** | Single Kling clip covers full 3-beat structure (Hook → Build → Payoff) |
 | 30s | Extended storytelling | Requires 2 sequential Kling clips |
 | 45s | Detailed reviews | Requires multi-clip stitching |
 | 60s | Deep dives, tutorials | Requires multi-clip stitching |
 
-**Kling v3.0**: Supports 3-15 seconds per generation. The UGC pipeline generates a single 15s clip.
+**Kling v3.0**: Supports 3-15 seconds per generation. The UGC pipeline generates a single 12s clip (optimised for lip sync reliability).

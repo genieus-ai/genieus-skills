@@ -1,58 +1,54 @@
 ---
 name: generate-video
-description: Generate videos using the genieus-generate-video CLI and retry failed downloads with genieus-genieus-download-video. Use when creating videos with Veo models (veo-3.1-generate-preview, veo-3.1-fast-generate-preview) or Kling models (kling-v3.0-pro, kling-v3.0-standard), text-to-video, image-to-video, or retrying video downloads.
+description: Generate videos using the generate-video CLI and retry failed downloads
+  with download-video. Use when creating videos with Veo models (veo-3.1-generate-preview,
+  veo-3.1-fast-generate-preview) or Kling models (kling-v3.0-pro, kling-v3.0-standard),
+  text-to-video, image-to-video, or retrying video downloads.
 user-invocable: true
 slug: generate-video
-tagline: "Text to video. Image to video. Any model."
+tagline: Text to video. Image to video. Any model.
 category: video
-icon: "🎬"
+icon: 🎬
 keywords:
-  - text to video
-  - AI video generation
-  - Veo video model
-  - Kling video
-  - image to video
+- text to video
+- AI video generation
+- Veo video model
+- Kling video
+- image to video
 stats:
-  - value: "2"
-    label: "Model providers"
-  - value: "<60s"
-    label: "Generation time"
-  - value: "Free"
-    label: "Open source"
+- value: '2'
+  label: Model providers
+- value: <60s
+  label: Generation time
+- value: Free
+  label: Open source
 faq:
-  - q: "What video models are supported?"
-    a: "Google Veo 3.1 (standard and fast) and WaveSpeed Kling 3.0 (pro and standard)."
-  - q: "Can I generate video from an image?"
-    a: "Yes — both Veo and Kling support image-to-video generation."
-  - q: "What if my video download fails?"
-    a: "Use the companion genieus-download-video CLI to retry failed Veo downloads."
+- q: What video models are supported?
+  a: Google Veo 3.1 (standard and fast) and WaveSpeed Kling 3.0 (pro and standard).
+- q: Can I generate video from an image?
+  a: Yes — both Veo and Kling support image-to-video generation.
+- q: What if my video download fails?
+  a: Use the companion genieus-download-video CLI to retry failed Veo downloads.
 install:
-  skillsmp_url: "https://skillsmp.com/skill/generate-video"
-  github_url: "https://github.com/genieus/genieus-skills/tree/main/skills/generate-video"
+  skillsmp_url: https://skillsmp.com/skill/generate-video
+  github_url: https://github.com/genieus/genieus-skills/tree/main/skills/generate-video
 ---
 
-# genieus-generate-video CLI
+# generate-video CLI
 
-Generate videos using Google Veo or WaveSpeed Kling models. The CLI handles API calls, async polling, video download, and JSON output. A companion `genieus-genieus-download-video` CLI retries failed Veo downloads.
-
-## Prerequisites
-
-- **Python 3.12+**
-- `pip install genieus-creative-tools`
-- `GOOGLE_API_KEY` environment variable (for Veo models)
-- `WAVESPEED_API_KEY` environment variable (for Kling models)
+Generate videos using Google Veo or WaveSpeed Kling models. The CLI handles API calls, async polling, video download, and JSON output. A companion `download-video` CLI retries failed Veo downloads.
 
 ## When to Use This Skill
 
 - User asks to generate or create a video
 - User needs text-to-video or image-to-video generation
 - User mentions Veo, Kling, video generation, or specific model IDs
-- User needs to retry a failed video download (`genieus-download-video`)
+- User needs to retry a failed video download (`download-video`)
 
 ## generate-video CLI Usage
 
 ```bash
-genieus-generate-video \
+generate-video \
   --provider google \
   --model <model-id> \
   --prompt "your prompt" \
@@ -84,14 +80,14 @@ The command **blocks until complete** — it handles polling internally. Typical
 
 ### Video Retention
 
-Generated videos expire after **2 days** on Google's servers. The CLI downloads immediately after generation. If download fails, use `genieus-download-video` to retry before expiry.
+Generated videos expire after **2 days** on Google's servers. The CLI downloads immediately after generation. If download fails, use `download-video` to retry before expiry.
 
-## genieus-download-video CLI Usage
+## download-video CLI Usage
 
 Retry downloading a previously generated Veo video when `generate-video` succeeded at generation but failed at download. **Veo only** — Kling downloads are handled directly and do not support retry.
 
 ```bash
-genieus-download-video \
+download-video \
   --file <file-name> \
   --output path/to/output.mp4
 ```
@@ -112,7 +108,7 @@ genieus-download-video \
 }
 ```
 
-Retry with: `genieus-download-video --file files/abc123 --output video.mp4`
+Retry with: `download-video --file files/abc123 --output video.mp4`
 
 ## Model Comparison
 
@@ -163,7 +159,7 @@ All output goes to **stdout** as JSON. Progress messages go to **stderr**.
 | `0` | Success |
 | `1` | Generation or download failed |
 | `2` | Invalid provider or model |
-| `3` | Connection error |
+| `3` | Proxy unreachable |
 
 ## Error Handling
 
@@ -172,16 +168,16 @@ All output goes to **stdout** as JSON. Progress messages go to **stderr**.
 | `generation_failed` | General failure | Check prompt, retry |
 | `content_policy` | Prompt violates policy | Adjust prompt |
 | `timeout` | Generation took >6 min | Retry once |
-| `download_failed` | Generation OK, download failed | Use `genieus-download-video --file <metadata.file_name>` to retry |
+| `download_failed` | Generation OK, download failed | Use `download-video --file <metadata.file_name>` to retry |
 | `quota_exceeded` | Rate limit hit | Wait 30s, retry |
-| `connection_error` | API unreachable | Check network/API key, retry |
+| `proxy_unreachable` | GenAI proxy is down | Cannot proceed, skip generation |
 
 ## Examples
 
 ### Text-to-video
 
 ```bash
-genieus-generate-video \
+generate-video \
   --provider google \
   --model veo-3.1-generate-preview \
   --prompt "A cinematic drone shot over a coastal cliff at golden hour, waves crashing below" \
@@ -192,7 +188,7 @@ genieus-generate-video \
 ### Image-to-video (UGC style)
 
 ```bash
-genieus-generate-video \
+generate-video \
   --provider google \
   --model veo-3.1-generate-preview \
   --prompt "The creator leans forward and speaks directly to camera..." \
@@ -207,7 +203,7 @@ genieus-generate-video \
 
 ```bash
 # After generate-video returns error_code "download_failed" with metadata.file_name
-genieus-download-video \
+download-video \
   --file files/abc123 \
   --output videos/ugc_video.mp4
 ```
@@ -215,7 +211,7 @@ genieus-download-video \
 ### Fast model for iteration
 
 ```bash
-genieus-generate-video \
+generate-video \
   --provider google \
   --model veo-3.1-fast-generate-preview \
   --prompt "Quick test: creator holds product and smiles" \
@@ -227,7 +223,7 @@ genieus-generate-video \
 ### Kling text-to-video
 
 ```bash
-genieus-generate-video \
+generate-video \
   --provider wavespeed \
   --model kling-v3.0-pro \
   --prompt "A product rotating on a turntable with soft studio lighting" \

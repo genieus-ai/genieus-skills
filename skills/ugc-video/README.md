@@ -1,4 +1,4 @@
-# UGC Video Generator Skill — v5.0 (Kling 15s)
+# UGC Video Generator Skill — v5.0 (Kling 12s)
 
 Generate UGC-native video content for TikTok and Instagram Reels from a product URL. Redesigned from 3 stops to **2 stops**, with merged creative phases and 4 image variants. Target: **4-8 minutes end-to-end**.
 
@@ -36,7 +36,7 @@ ugc-video-fast/
 | Stop | What the User Sees | Decision | Time |
 |------|-------------------|----------|------|
 | **STOP 1** | Product summary + top 4 topics | Pick 1 topic | ~30s |
-| **STOP 2** | 4 image variants + shot list (15s, 3 beats, 1 hook) | Pick 1 image + video opt-in | ~30-60s |
+| **STOP 2** | 4 image variants + shot list (12s, 3 beats, 1 hook) | Pick 1 image + video opt-in | ~30-60s |
 
 **Between stops**: Everything runs automatically. Phase 3-5 runs as a single LLM call. Phase 6 generates 4 images concurrently.
 
@@ -53,7 +53,7 @@ ugc-video-fast/
 | STOP 2 | Brief + image comparison (A vs B) | 4 images + shot list + video opt-in |
 | STOP 3 | Shot list review + video opt-in | Eliminated (absorbed into STOP 2) |
 | Hook variants | 3 (user picks at video gen) | 1 (no selection needed) |
-| Video duration | 30s (4 beats) | 15s (3 beats: Hook → Build → Payoff) |
+| Video duration | 30s (4 beats) | 12s (3 beats: Hook → Build → Payoff) |
 | Video trigger | After STOP 3 approval | Auto-fires after STOP 2 selection |
 
 ## Campaign Output Structure
@@ -93,7 +93,7 @@ campaigns/{product-slug}/
 
 ## Version History
 
-- **v5.0** (2026-03-19): Kling v3.0 Standard replaces Veo 3.1. 15s video, 3-beat structure, concise motion prompts.
+- **v5.0** (2026-03-19): Kling v3.0 Standard replaces Veo 3.1. 12s video (optimised for lip sync), 3-beat structure, concise motion prompts.
 - **v4.3** (2026-03-11): Merged imgPrompt into creative_direction.json. Eliminated starting_frame.json. Phase 3-5 now produces 2 artifacts (down from 3). One fewer JSON file write and read per run.
 - **v4.2** (2026-03-11): Eliminated ugc_brief.json + platform_captions.md. Dropped topic/brief scoring. Trimmed creative_direction.json. Starting frame derives directly from creative direction. Phase 3-5 reference files 6→3.
 - **v4.1** (2026-03-10): 8s video — single hook (no variants), 2-beat structure (Hook + Reveal), eliminated hook selection step

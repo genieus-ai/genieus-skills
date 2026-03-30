@@ -1,6 +1,6 @@
 # Kling v3.0 Models
 
-Kling video models via WaveSpeed API. Two variants: Pro (quality) and Standard (speed).
+Kling video models via WaveSpeed proxy. Two variants: Pro (quality) and Standard (speed).
 
 ## Models
 

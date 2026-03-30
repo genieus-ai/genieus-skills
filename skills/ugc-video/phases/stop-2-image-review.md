@@ -33,12 +33,12 @@ Emotional journey: {emotionalJourney}
 
 ---
 
-Shot List (15s video):
+Shot List (12s video):
   Hook: {hookType} — "{hookLine}"
   Beat 1 (Hook): {purpose} ({duration}s)
   Beat 2 (Build): {purpose} ({duration}s)
   Beat 3 (Payoff): {purpose} ({duration}s)
-  Total: 15s
+  Total: 12s
 
 ---
 
@@ -52,7 +52,7 @@ Image Generation:
 
 ```text
 Quality Checks:
-  ✓/✗ Beat 1 + Beat 2 + Beat 3 = 15s?
+  ✓/✗ Beat 1 + Beat 2 + Beat 3 = 12s?
   ✓/✗ Every beat has verbatim dialogue?
   ✓/✗ Every beat has physical performance direction?
   ✓/✗ Product never centred, never hero-lit?
