@@ -1,0 +1,32 @@
+{
+  "name": "genieus-creative-marketplace",
+  "description": "Development marketplace for Superpowers core skills library",
+  "owner": {
+    "name": "Genieus",
+    "email": "team@genieus.io"
+  },
+  "plugins": [
+    {
+      "name": "genieus-creative-skills",
+      "description": "Professional image/video generation and UGC content creation powered by Gemini, Veo, and Kling",
+      "source": ".",
+      "author": {
+        "name": "Genieus",
+        "email": "team@genieus.io"
+      },
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": [
+        "image-generation",
+        "video-generation",
+        "ugc",
+        "gemini",
+        "kling",
+        "veo",
+        "creative",
+        "ai-content"
+      ],
+      "category": "creative"
+    }
+  ]
+}

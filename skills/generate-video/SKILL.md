@@ -1,0 +1,260 @@
+---
+name: generate-video
+description: Generate videos using the genieus-generate-video CLI and retry failed downloads with genieus-genieus-download-video. Use when creating videos with Veo models (veo-3.1-generate-preview, veo-3.1-fast-generate-preview) or Kling models (kling-v3.0-pro, kling-v3.0-standard), text-to-video, image-to-video, or retrying video downloads.
+user-invocable: true
+slug: generate-video
+tagline: "Text to video. Image to video. Any model."
+category: video
+icon: "🎬"
+keywords:
+  - text to video
+  - AI video generation
+  - Veo video model
+  - Kling video
+  - image to video
+stats:
+  - value: "2"
+    label: "Model providers"
+  - value: "<60s"
+    label: "Generation time"
+  - value: "Free"
+    label: "Open source"
+faq:
+  - q: "What video models are supported?"
+    a: "Google Veo 3.1 (standard and fast) and WaveSpeed Kling 3.0 (pro and standard)."
+  - q: "Can I generate video from an image?"
+    a: "Yes — both Veo and Kling support image-to-video generation."
+  - q: "What if my video download fails?"
+    a: "Use the companion genieus-download-video CLI to retry failed Veo downloads."
+install:
+  skillsmp_url: "https://skillsmp.com/skill/generate-video"
+  github_url: "https://github.com/genieus/genieus-skills/tree/main/skills/generate-video"
+---
+
+# genieus-generate-video CLI
+
+Generate videos using Google Veo or WaveSpeed Kling models. The CLI handles API calls, async polling, video download, and JSON output. A companion `genieus-genieus-download-video` CLI retries failed Veo downloads.
+
+## Prerequisites
+
+- **Python 3.12+**
+- `pip install genieus-creative-tools`
+- `GOOGLE_API_KEY` environment variable (for Veo models)
+- `WAVESPEED_API_KEY` environment variable (for Kling models)
+
+## When to Use This Skill
+
+- User asks to generate or create a video
+- User needs text-to-video or image-to-video generation
+- User mentions Veo, Kling, video generation, or specific model IDs
+- User needs to retry a failed video download (`genieus-download-video`)
+
+## generate-video CLI Usage
+
+```bash
+genieus-generate-video \
+  --provider google \
+  --model <model-id> \
+  --prompt "your prompt" \
+  --output path/to/output.mp4 \
+  [--image path/to/starting_frame.png] \
+  [--aspect-ratio 9:16] \
+  [--negative-prompt "what to exclude"] \
+  [--person-generation allow_adult] \
+  [--duration 8]
+```
+
+### Flags
+
+| Flag | Required | Default | Description |
+|------|----------|---------|-------------|
+| `--provider` | Yes | — | Provider name: `google` (Veo) or `wavespeed` (Kling) |
+| `--model` | Yes | — | Model ID (see Model Comparison below) |
+| `--prompt` | Yes | — | Generation prompt (200-400 words recommended for quality) |
+| `--output` | Yes | — | Output `.mp4` file path |
+| `--image` | No | — | Starting frame image for image-to-video mode |
+| `--aspect-ratio` | No | `9:16` | `16:9`, `9:16`, or `1:1` (Kling only supports these three) |
+| `--negative-prompt` | No | — | Describe what NOT to include |
+| `--person-generation` | No | — | `allow_all` (text-to-video) or `allow_adult` (required for image-to-video) |
+| `--duration` | No | — | Duration in seconds. **Veo:** `4`, `6`, or `8` (default: 8). **Kling:** any integer 3–15 (default: 5) |
+
+### Async Behavior
+
+The command **blocks until complete** — it handles polling internally. Typical time: 60-120 seconds, up to 6 minutes at peak. Progress messages appear on stderr. Do NOT run in background.
+
+### Video Retention
+
+Generated videos expire after **2 days** on Google's servers. The CLI downloads immediately after generation. If download fails, use `genieus-download-video` to retry before expiry.
+
+## genieus-download-video CLI Usage
+
+Retry downloading a previously generated Veo video when `generate-video` succeeded at generation but failed at download. **Veo only** — Kling downloads are handled directly and do not support retry.
+
+```bash
+genieus-download-video \
+  --file <file-name> \
+  --output path/to/output.mp4
+```
+
+| Flag | Required | Description |
+|------|----------|-------------|
+| `--file` | Yes | File name from error metadata (e.g., `files/abc123`) |
+| `--output` | Yes | Output file path |
+
+**When to use:** The `generate-video` error response has `error_code: "download_failed"` and `metadata.file_name` is present:
+
+```json
+{
+  "status": "error",
+  "error_code": "download_failed",
+  "error_message": "Connection reset",
+  "metadata": {"file_name": "files/abc123"}
+}
+```
+
+Retry with: `genieus-download-video --file files/abc123 --output video.mp4`
+
+## Model Comparison
+
+| Model | Provider | ID | Audio | Speed | Best For |
+|-------|----------|----|-------|-------|----------|
+| **Veo 3.1** | `google` | `veo-3.1-generate-preview` | Native | Standard (60-120s) | Full-featured generation, native audio, production quality |
+| **Veo 3.1 Fast** | `google` | `veo-3.1-fast-generate-preview` | Native | Faster | Rapid iteration, programmatic use, A/B testing |
+| **Kling v3.0 Pro** | `wavespeed` | `kling-v3.0-pro` | Yes (default on) | Standard | High-quality generation, complex scenes |
+| **Kling v3.0 Standard** | `wavespeed` | `kling-v3.0-std` | Yes (default on) | Faster | Quick iteration, simpler scenes |
+
+See [models/veo-3.1.md](models/veo-3.1.md), [models/veo-3.1-fast.md](models/veo-3.1-fast.md), and [models/kling-v3.md](models/kling-v3.md) for details.
+
+## JSON Output
+
+All output goes to **stdout** as JSON. Progress messages go to **stderr**.
+
+### Success
+
+```json
+{
+  "status": "success",
+  "provider": "google",
+  "model": "veo-3.1-generate-preview",
+  "output_files": ["videos/ugc_video.mp4"],
+  "elapsed_seconds": 94.2,
+  "metadata": {"aspect_ratio": "9:16", "mode": "image-to-video"}
+}
+```
+
+### Error
+
+```json
+{
+  "status": "error",
+  "provider": "google",
+  "model": "veo-3.1-generate-preview",
+  "error_code": "download_failed",
+  "error_message": "Connection reset",
+  "elapsed_seconds": 85.3,
+  "metadata": {"file_name": "files/abc123"}
+}
+```
+
+## Exit Codes
+
+| Code | Meaning |
+|------|---------|
+| `0` | Success |
+| `1` | Generation or download failed |
+| `2` | Invalid provider or model |
+| `3` | Connection error |
+
+## Error Handling
+
+| `error_code` | Meaning | Recovery |
+|--------------|---------|----------|
+| `generation_failed` | General failure | Check prompt, retry |
+| `content_policy` | Prompt violates policy | Adjust prompt |
+| `timeout` | Generation took >6 min | Retry once |
+| `download_failed` | Generation OK, download failed | Use `genieus-download-video --file <metadata.file_name>` to retry |
+| `quota_exceeded` | Rate limit hit | Wait 30s, retry |
+| `connection_error` | API unreachable | Check network/API key, retry |
+
+## Examples
+
+### Text-to-video
+
+```bash
+genieus-generate-video \
+  --provider google \
+  --model veo-3.1-generate-preview \
+  --prompt "A cinematic drone shot over a coastal cliff at golden hour, waves crashing below" \
+  --output videos/drone_shot.mp4 \
+  --aspect-ratio 16:9
+```
+
+### Image-to-video (UGC style)
+
+```bash
+genieus-generate-video \
+  --provider google \
+  --model veo-3.1-generate-preview \
+  --prompt "The creator leans forward and speaks directly to camera..." \
+  --image images/starting_frame.png \
+  --output videos/ugc_video.mp4 \
+  --aspect-ratio 9:16 \
+  --person-generation allow_adult \
+  --negative-prompt "professional lighting, studio setup, cinematic, polished"
+```
+
+### Download retry
+
+```bash
+# After generate-video returns error_code "download_failed" with metadata.file_name
+genieus-download-video \
+  --file files/abc123 \
+  --output videos/ugc_video.mp4
+```
+
+### Fast model for iteration
+
+```bash
+genieus-generate-video \
+  --provider google \
+  --model veo-3.1-fast-generate-preview \
+  --prompt "Quick test: creator holds product and smiles" \
+  --output videos/test.mp4 \
+  --aspect-ratio 9:16 \
+  --duration 4
+```
+
+### Kling text-to-video
+
+```bash
+genieus-generate-video \
+  --provider wavespeed \
+  --model kling-v3.0-pro \
+  --prompt "A product rotating on a turntable with soft studio lighting" \
+  --output videos/product_spin.mp4 \
+  --aspect-ratio 1:1
+```
+
+## Prompting
+
+Descriptive detail elevates video output. Include audio cues for Veo 3.1's native audio. See:
+
+- **[Prompt guide](prompting/guide.md)** — Writing basics, audio cues, negative prompts, prompt elements
+- **[Examples](prompting/examples.md)** — Curated prompt examples with expected output descriptions
+
+## Limitations
+
+### Veo
+
+- All generated videos include a SynthID watermark
+- Latency: 11 seconds to 6 minutes (peak hours)
+- Video retention: 2 days on server — download before expiry
+- Resolution: 720p via CLI (1080p/4K are API-only, not exposed in CLI)
+- **Not exposed in CLI** (API-only features): video extension, interpolation, reference images, resolution selection
+
+### Kling
+
+- Resolution: 720p (fixed per aspect ratio)
+- Audio generated by default (no flag needed)
+- CLI sends a default `negative_prompt` automatically (text, captions, distortion). Override with `--negative-prompt` if needed.
+- `--person-generation` flag is accepted but not used by WaveSpeed API
