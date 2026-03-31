@@ -23,15 +23,31 @@ stats:
   label: No card needed
 faq:
 - q: What models does it support?
-  a: Gemini 2.5 Flash Image and Gemini 3 Pro Image Preview.
-- q: Can I use reference images?
-  a: Yes — pass reference images as input for style transfer, editing, or composition
-    guidance.
-- q: How many image variants can I generate?
-  a: Up to 4 variants per run with a single prompt.
+  a: Gemini 2.5 Flash Image for fast iteration and Gemini 3 Pro Image Preview for
+    high-quality output. Both support text-to-image and image editing with reference images.
+- q: Can I use my own product photos as references?
+  a: Yes — pass reference images as input for style transfer, composition guidance,
+    or editing. The model preserves your product's appearance while generating new scenes and angles.
+- q: What output formats and sizes are available?
+  a: Any aspect ratio (1:1, 9:16, 16:9, 4:3, 3:4) and up to 2K resolution. Output
+    is PNG format, ready for social media or e-commerce platforms.
 install:
   skillsmp_url: https://skillsmp.com/skill/generate-image
   github_url: https://github.com/genieus/genieus-skills/tree/main/skills/generate-image
+display-name: "Generate AI Product Photos"
+display-description: |
+  Create studio-quality product images with Gemini AI models. Generate multiple variants from a single prompt, use reference images for style transfer, and output in any aspect ratio — perfect for e-commerce listings, social media, and ad creatives.
+sample-output: |
+  ✓ Generated 4 product photo variants (9:16)
+  Output files:
+    images/product_shot_1.png — clean studio, white background
+    images/product_shot_2.png — lifestyle, wooden table setting
+    images/product_shot_3.png — creator holding product, natural light
+    images/product_shot_4.png — flat lay with complementary items
+related-slugs:
+  - generate-video
+  - ugc-video
+try-it-command: "/generate-image --prompt 'product photo of [your product]' --variants 4"
 ---
 
 # generate-image CLI

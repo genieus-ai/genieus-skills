@@ -21,15 +21,28 @@ stats:
   - value: "<10s"
     label: "To first output"
 faq:
-  - q: "What hook patterns are included?"
-    a: "POV moment, curiosity/intrigue, proof/result, relatable problem, and bold claim — each structurally different."
-  - q: "Do I need a product URL?"
-    a: "No — you can paste a URL for auto-detection or enter product details manually."
-  - q: "Can I use these hooks for paid ads?"
-    a: "Yes — hooks are structured for both organic UGC and paid TikTok/Meta ad formats."
+  - q: "How are these different from ChatGPT-generated hooks?"
+    a: "These hooks are built on 5 proven UGC ad patterns (POV, curiosity, proof, relatable problem, bold claim) with authentic creator voice. They're structured for TikTok ad performance, not generic copywriting."
+  - q: "Will these work for my niche or product?"
+    a: "Yes — the skill adapts to any product category. You provide your product URL or details, and it generates hooks tailored to your audience and pain points automatically."
+  - q: "Can I use these hooks as input for other Genieus skills?"
+    a: "Absolutely — feed your best hooks into Create UGC Ad Scripts for full scripts, or Generate 30 Ad Variations for a creative testing matrix."
 install:
   skillsmp_url: "https://skillsmp.com/skill/tiktok-hook-generator"
   github_url: "https://github.com/quochungto/genieus-skills/tree/main/skills/tiktok-hook-generator"
+display-name: "Generate TikTok Ad Hooks"
+display-description: |
+  Turn any product URL into 20 scroll-stopping TikTok ad hooks in under 10 seconds. Five proven hook patterns — POV, curiosity, proof, relatable, and bold claim — each crafted in authentic creator voice. No copywriter needed.
+sample-output: |
+  1. "POV: You've been using the wrong cleanser this whole time and your skin is literally screaming"
+  2. "I was mass by this collagen brand but honestly? My skin hasn't looked this good since 2019"
+  3. "Stop scrolling if you've tried everything for your acne and nothing works"
+  4. "My dermatologist asked what I changed — it was just this one product"
+  5. "The difference between my skin 30 days ago and now is actually insane"
+related-slugs:
+  - tiktok-ad-script-generator
+  - tiktok-creative-testing
+try-it-command: "/tiktok-hook-generator https://your-product-url.com"
 ---
 
 # TikTok Hook Generator — v1.0

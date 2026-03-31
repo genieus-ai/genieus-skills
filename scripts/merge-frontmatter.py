@@ -23,6 +23,8 @@ DISPLAY_FIELDS = {
     "user-invocable",
     "slug", "tagline", "category", "icon",
     "keywords", "stats", "faq", "install",
+    "display-name", "display-description", "sample-output",
+    "related-slugs", "try-it-command",
 }
 
 

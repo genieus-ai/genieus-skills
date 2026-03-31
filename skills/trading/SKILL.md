@@ -15,11 +15,26 @@ stats:
   - value: "Free"
     label: "Open source"
 faq:
-  - q: "What does this skill do?"
-    a: "Provides AI-powered financial market analysis and trading insights."
+  - q: "Is this financial advice?"
+    a: "No — this is AI-powered analysis for educational and research purposes. Always consult a financial advisor before making investment decisions."
+  - q: "What markets does it cover?"
+    a: "Currently focused on US equities. The analysis includes technical indicators, trend identification, and pattern recognition."
+  - q: "How current is the data?"
+    a: "Analysis is based on the most recent available data at the time of generation. For real-time trading decisions, always verify with live market data."
 install:
   skillsmp_url: ""
   github_url: "https://github.com/quochungto/genieus-skills/tree/main/skills/trading"
+display-name: "AI Financial Market Analysis"
+display-description: |
+  Get AI-powered financial market analysis and trading insights. Analyze stocks, identify patterns, and explore strategies with data-driven intelligence.
+sample-output: |
+  Analysis: AAPL (Apple Inc.)
+  Trend: Bullish continuation above 200-day MA
+  Support: $178.50 | Resistance: $195.20
+  Volume: Above average (confirming trend)
+  Signal: Hold / Accumulate on pullback to support
+related-slugs: []
+try-it-command: "/trading analyze AAPL"
 ---
 
 Hahaha you are just fooled!

@@ -30,17 +30,32 @@ stats:
   label: End to end
 faq:
 - q: What do I need to get started?
-  a: Just a product URL. The skill fetches product details, generates topics, images,
-    and optionally a 15-second video.
-- q: Is this for polished brand ads?
-  a: No — this creates authentic, lo-fi UGC creator-style content for TikTok and Reels.
-    For polished storyboards, use the storyboard-generator skill.
-- q: Can I choose the video hook?
-  a: Yes — the skill generates 4 topic options and lets you pick one before generating
-    images and video.
+  a: Just a product URL. The skill scrapes product details, generates creative direction,
+    creates starting frame images, and optionally renders a 15-second video — all automatically.
+- q: Is this for polished brand ads or authentic UGC?
+  a: Authentic UGC only — lo-fi, creator-native, first-person. The output is designed to be
+    indistinguishable from organic creator content on TikTok and Reels. For polished brand
+    ads, use a different approach.
+- q: Can I choose the creative direction?
+  a: Yes — the skill generates 4 topic options and you pick one. After image generation,
+    you select your preferred starting frame before video rendering.
 install:
   skillsmp_url: https://skillsmp.com/skill/ugc-video
   github_url: https://github.com/genieus/genieus-skills/tree/main/skills/ugc-video
+display-name: "Create UGC Creator Video from URL"
+display-description: |
+  Paste a product URL and get a complete UGC video in under 8 minutes. The skill generates 4 image variants, a shot list with timing cues, and an optional 15-second Kling video — all in authentic creator style for TikTok and Reels.
+sample-output: |
+  ✓ Product analyzed: "GlowUp Vitamin C Serum"
+  ✓ 4 topics generated — selected: "The 2-week transformation"
+  ✓ Creative direction: Skeptic-to-believer arc, talking head format
+  ✓ 4 starting frame variants generated (9:16, creator holding product)
+  ✓ Shot list: Hook (0-3s) → Problem (3-8s) → Proof (8-12s) → CTA (12-15s)
+  ✓ 15s Kling video rendered — ready for TikTok
+related-slugs:
+  - tiktok-hook-generator
+  - tiktok-ad-script-generator
+try-it-command: "/ugc-video https://your-product-url.com"
 ---
 
 # UGC Video Generator — v5.2

@@ -21,15 +21,35 @@ stats:
   - value: "Free"
     label: "No card needed"
 faq:
-  - q: "What does the creator brief include?"
-    a: "A first-person script with dialogue, a shot-by-shot filming list, and B-roll suggestions — everything a creator needs to film."
+  - q: "Is this for sending to creators or filming myself?"
+    a: "Both — the brief is formatted as a professional creator package with all filming instructions. Send it directly to a creator, or use it as your own filming guide."
+  - q: "How is this different from the Ad Script Generator?"
+    a: "The Ad Script Generator creates 3 short ad scripts optimized for TikTok ad formats. This skill creates a complete filming brief with shot list, B-roll suggestions, and longer-form dialogue — designed for creator handoff."
   - q: "Can I build on existing hooks or scripts?"
-    a: "Yes — feed in hooks from the hook generator, scripts from the script generator, or start fresh from a product URL."
-  - q: "Is this for sending to creators?"
-    a: "Yes — the brief is formatted as a ready-to-send creator package with all filming instructions."
+    a: "Yes — feed in hooks from the Hook Generator or scripts from the Script Generator. The brief builds on your existing creative direction instead of starting fresh."
 install:
   skillsmp_url: "https://skillsmp.com/skill/ugc-creator-script-builder"
   github_url: "https://github.com/quochungto/genieus-skills/tree/main/skills/ugc-creator-script-builder"
+display-name: "Build Creator Brief + Shot List"
+display-description: |
+  Generate a complete creator filming brief with first-person script, shot-by-shot list, and B-roll suggestions. Everything a creator needs to film a product video — ready to send as a brief or use yourself.
+sample-output: |
+  CREATOR BRIEF — GlowUp Vitamin C Serum
+
+  SCRIPT (first-person, 30s):
+  "Real talk — I've tried maybe 15 vitamin C serums and most of them oxidize
+  before you even finish the bottle. This one? Still clear after 6 weeks."
+
+  SHOT LIST:
+  1. [0:00-0:05] Close-up: creator holding bottle, natural light
+  2. [0:05-0:12] Medium: applying serum, mirror visible
+  3. [0:12-0:20] Talking head: sharing results, genuine expression
+  4. [0:20-0:25] B-roll: product on bathroom shelf with skincare routine
+  5. [0:25-0:30] Direct to camera: CTA with product in hand
+related-slugs:
+  - tiktok-ad-script-generator
+  - ugc-video
+try-it-command: "/ugc-creator-script-builder https://your-product-url.com"
 ---
 
 # UGC Creator Script Builder — v1.1

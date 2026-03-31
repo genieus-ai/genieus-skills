@@ -21,15 +21,30 @@ stats:
   - value: "Free"
     label: "No card needed"
 faq:
-  - q: "What does the 30-variation matrix include?"
-    a: "5 hooks × 3 angles × 2 CTAs = 30 unique creative cards, each ready to brief to a creator or agency."
-  - q: "Can I feed in existing hooks?"
-    a: "Yes — use hooks from the tiktok-hook-generator or paste your own. The matrix builds on top of them."
-  - q: "What ad platforms does this work for?"
-    a: "Primarily TikTok and Meta — the creative cards follow UGC ad formats used across both platforms."
+  - q: "Why 30 variations instead of just picking the best one?"
+    a: "Creative fatigue is the #1 killer of paid ad performance. Testing 30 variations lets you find winners faster and always have fresh creatives ready. The matrix is structured so each variation is meaningfully different."
+  - q: "Can I use these with my existing ad team or agency?"
+    a: "Yes — each variation is formatted as a brief card with hook, angle, CTA, format, and creator persona. Hand the matrix to your team and they can produce all 30."
+  - q: "Do I need to start from scratch or can I build on existing hooks?"
+    a: "Both — paste hooks from the Hook Generator or your own, and the matrix builds angles and CTAs around them. Or start from a product URL for a fully generated matrix."
 install:
   skillsmp_url: "https://skillsmp.com/skill/tiktok-creative-testing"
   github_url: "https://github.com/quochungto/genieus-skills/tree/main/skills/tiktok-creative-testing"
+display-name: "Generate 30 Ad Variations"
+display-description: |
+  Create a 30-variation creative testing matrix from any product. 5 hooks × 3 angles × 2 CTAs = 30 unique ad creatives, each formatted as a ready-to-brief creative card. Scale your ad testing without scaling your team.
+sample-output: |
+  VARIATION 12 of 30
+  Hook: "Nobody is talking about this ingredient yet"
+  Angle: Social proof — community validation
+  CTA: "Link in bio — selling fast"
+  Format: Talking head + product close-up
+  Creator persona: The Skeptic
+  Duration: 15s
+related-slugs:
+  - tiktok-hook-generator
+  - tiktok-ad-script-generator
+try-it-command: "/tiktok-creative-testing https://your-product-url.com"
 ---
 
 # TikTok Creative Testing Generator — v1.0

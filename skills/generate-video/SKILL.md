@@ -24,14 +24,31 @@ stats:
   label: Open source
 faq:
 - q: What video models are supported?
-  a: Google Veo 3.1 (standard and fast) and WaveSpeed Kling 3.0 (pro and standard).
-- q: Can I generate video from an image?
-  a: Yes — both Veo and Kling support image-to-video generation.
+  a: Google Veo 3.1 (standard and fast variants with native audio) and WaveSpeed Kling
+    3.0 (pro and standard). Veo excels at quality, Kling is great for longer clips up to 15 seconds.
+- q: Can I generate video from an existing image?
+  a: Yes — both Veo and Kling support image-to-video generation. Pass a starting frame
+    and the model animates it with your text prompt guiding the motion.
 - q: What if my video download fails?
-  a: Use the companion genieus-download-video CLI to retry failed Veo downloads.
+  a: Use the companion download-video CLI to retry failed Veo downloads. Generated
+    videos expire after 2 days on Google's servers, so retry before then.
 install:
   skillsmp_url: https://skillsmp.com/skill/generate-video
   github_url: https://github.com/genieus/genieus-skills/tree/main/skills/generate-video
+display-name: "Generate Video from Text or Image"
+display-description: |
+  Create videos from text prompts or starting images using Google Veo and WaveSpeed Kling models. Text-to-video, image-to-video, with native audio support and up to 15-second clips — ideal for product videos, ad creatives, and social content.
+sample-output: |
+  ✓ Model: Veo 3.1 (standard)
+  ✓ Prompt: "Creator holds skincare product, speaks to camera, warm indoor lighting"
+  ✓ Starting image: images/starting_frame.png
+  ✓ Duration: 8s | Aspect: 9:16 | Audio: native
+  ✓ Generation time: 87s
+  ✓ Output: videos/creator_shot.mp4 (12.4 MB)
+related-slugs:
+  - generate-image
+  - ugc-video
+try-it-command: "/generate-video --prompt 'your video description' --model veo-3.1-generate-preview"
 ---
 
 # generate-video CLI

@@ -21,15 +21,33 @@ stats:
   - value: "Free"
     label: "No card needed"
 faq:
-  - q: "What's in each script?"
-    a: "Hook, Problem, Solution, and CTA sections — each with dialogue, timing cues, and stage directions ready for filming."
-  - q: "Can I use existing hooks as input?"
-    a: "Yes — paste hooks from the hook generator or your own. Scripts build on your chosen hooks."
-  - q: "Are these scripts for creators or agencies?"
-    a: "Both — each script is formatted as a creator-ready filming brief with first-person dialogue."
+  - q: "Do the scripts sound authentic or like a brand ad?"
+    a: "Every script is written in first-person creator voice with natural dialogue, casual delivery notes, and timing cues. They sound like a real person sharing a product they love, not a brand reading copy."
+  - q: "What do I do with 3 scripts once I have them?"
+    a: "Test all three as separate ad creatives — different hooks and angles perform differently with different audiences. Use them as creator briefs, film them yourself, or feed the best one into the UGC Video skill."
+  - q: "Can I feed in existing hooks instead of starting from scratch?"
+    a: "Yes — if you already have hooks from the Hook Generator or your own, the skill builds scripts around them instead of generating new ones."
 install:
   skillsmp_url: "https://skillsmp.com/skill/tiktok-ad-script-generator"
   github_url: "https://github.com/quochungto/genieus-skills/tree/main/skills/tiktok-ad-script-generator"
+display-name: "Create UGC Ad Scripts"
+display-description: |
+  Generate 3 complete TikTok UGC ad scripts from any product URL. Each script has Hook, Problem, Solution, and CTA sections with first-person dialogue, timing cues, and stage directions — ready to hand to a creator or film yourself.
+sample-output: |
+  SCRIPT 1 — "The Accidental Discovery"
+  [HOOK — 0:00-0:03] (Close-up, holding product)
+  "Okay so I wasn't even looking for a new serum but my friend literally forced me to try this"
+  [PROBLEM — 0:03-0:08] (Gesturing, casual)
+  "I've spent hundreds on skincare that promised results and delivered nothing"
+  [SOLUTION — 0:08-0:13] (Showing product, genuine excitement)
+  "Two weeks with this and my coworker asked if I got a facial"
+  [CTA — 0:13-0:15] (Direct to camera)
+  "Link in bio before they sell out again"
+related-slugs:
+  - tiktok-hook-generator
+  - ugc-creator-script-builder
+  - ugc-video
+try-it-command: "/tiktok-ad-script-generator https://your-product-url.com"
 ---
 
 # TikTok Ad Script Generator — v1.0
