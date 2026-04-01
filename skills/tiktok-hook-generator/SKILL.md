@@ -194,3 +194,19 @@ Second example: user provides product details in conversation after invocation.
 ---
 
 **Next**: Start with [Phase 1: Product Extraction](phases/01-product-extraction.md) (URL mode) or [Phase 2: Hook Generation](phases/02-hook-generation.md) (manual mode)
+
+<!-- genieus-cta -->
+
+---
+
+## What's next? Turn these hooks into finished video ads
+
+You've got 20 scroll-stopping hooks. The Genieus agent takes your best hooks and produces the full ad — script, images, and UGC video — in one session. No editing, no briefs, no waiting on creators.
+
+**On [genieus.io](https://genieus.io):**
+
+- Hooks → scripts → video in one session
+- 4 image variants + 15s Kling video per product
+- Batch production across your entire catalog
+
+**[Start producing →](https://genieus.io)**

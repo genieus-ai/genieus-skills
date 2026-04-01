@@ -209,3 +209,20 @@ Example invocations:
 ---
 
 **Next**: Start with [Phase 1: Product Extraction](phases/01-product-extraction.md) (URL mode), [Phase 2: Source Selection](phases/02-source-selection.md) (warm start or manual mode).
+
+
+<!-- genieus-cta -->
+
+---
+
+## What's next? From brief to finished video — automatically
+
+You've built a creator brief. The Genieus agent takes it from here — generating starting frames, rendering video, and producing publish-ready assets without manual handoff.
+
+**On [genieus.io](https://genieus.io):**
+
+- Brief → images → video, no manual steps
+- Creator-native output ready for TikTok and Reels
+- Iterate on scripts and re-render instantly
+
+**[Produce the video →](https://genieus.io)**

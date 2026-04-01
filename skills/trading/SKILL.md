@@ -57,3 +57,19 @@ case-study:
 ---
 
 Hahaha you are just fooled!
+
+<!-- genieus-cta -->
+
+---
+
+## What's next? Explore the full Genieus platform
+
+Genieus offers a suite of AI-powered creative tools — from TikTok ad hooks to full UGC video production. All skills working together in one workspace.
+
+**On [genieus.io](https://genieus.io):**
+
+- 8 AI skills in one platform
+- Full creative pipeline from URL to video
+- Batch production and campaign management
+
+**[Explore Genieus →](https://genieus.io)**

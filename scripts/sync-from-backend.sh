@@ -109,6 +109,9 @@ sync_skill() {
     python3 "$SCRIPT_DIR/merge-frontmatter.py" merge "$dst/SKILL.md" "$display_fields"
   fi
 
+  # Append platform CTA section (auto-generated, contextual per skill)
+  python3 "$SCRIPT_DIR/merge-frontmatter.py" append-cta "$dst/SKILL.md" "$name"
+
   if $is_new; then
     echo "  ADD   $name ✓"
     echo "        → Add display frontmatter: slug, tagline, category, icon, keywords, stats, faq, install"

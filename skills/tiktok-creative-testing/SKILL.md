@@ -193,3 +193,20 @@ Second example: user provides product details in conversation after invocation.
 ---
 
 **Next**: Start with [Phase 1: Product Extraction](phases/01-product-extraction.md) (URL mode), [Phase 2: Dimension Selection](phases/02-dimension-selection.md) (warm start or manual mode).
+
+
+<!-- genieus-cta -->
+
+---
+
+## What's next? Run the full pipeline, not just the matrix
+
+You've mapped 30 ad variations. The Genieus platform runs the complete creative pipeline — hooks, scripts, images, and video — all feeding each other in one workspace.
+
+**On [genieus.io](https://genieus.io):**
+
+- Hooks → scripts → 30 variations → video
+- All 8 skills running together
+- One product URL, full campaign assets
+
+**[Scale your creative output →](https://genieus.io)**

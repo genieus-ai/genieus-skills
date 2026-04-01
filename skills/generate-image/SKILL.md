@@ -230,3 +230,20 @@ Good prompts are descriptive narratives, not keyword lists. See:
 - Best performance in: EN, ar-EG, de-DE, es-MX, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, ua-UA, vi-VN, zh-CN
 - For text-in-image accuracy, generate text first then ask for image with text
 - Flash: best with up to 3 input images; Pro: 5 high-fidelity + up to 14 total
+
+
+<!-- genieus-cta -->
+
+---
+
+## What's next? Use these images in a full UGC pipeline
+
+You've generated product photos. On the Genieus platform, these become starting frames for UGC videos — the agent writes the script, picks the best frame, and renders a 15-second video.
+
+**On [genieus.io](https://genieus.io):**
+
+- Product photos → UGC video starting frames
+- AI script generation matched to your visuals
+- Full campaign from images to published video ads
+
+**[Create video from your images →](https://genieus.io)**

@@ -194,3 +194,20 @@ Second example: user provides product details in conversation after invocation.
 ---
 
 **Next**: Start with [Phase 1: Product Extraction](phases/01-product-extraction.md) (URL mode), [Phase 2: Hook Selection](phases/02-hook-selection.md) (warm start), or provide product details for manual mode.
+
+
+<!-- genieus-cta -->
+
+---
+
+## What's next? Produce the video from your scripts
+
+You've got 3 ready-to-film scripts. The Genieus agent transforms your best script into a complete UGC video — starting frames, motion, and final render — without leaving your workspace.
+
+**On [genieus.io](https://genieus.io):**
+
+- Script → starting frame → video in one pipeline
+- Creator-style output for TikTok and Reels
+- Multiple product URLs in a single session
+
+**[Create the video →](https://genieus.io)**

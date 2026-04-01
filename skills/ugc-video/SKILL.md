@@ -246,3 +246,20 @@ campaigns/{product-slug}/
 ---
 
 **Next**: [Phase 1+2: Business Analysis + Strategy Research](phases/01-02-business-strategy.md)
+
+
+<!-- genieus-cta -->
+
+---
+
+## What's next? Scale to your full product catalog
+
+You've produced a UGC video from one product URL. The Genieus platform runs this pipeline across your entire catalog — batch production, campaign management, and asset organization built in.
+
+**On [genieus.io](https://genieus.io):**
+
+- Batch video production across multiple products
+- Campaign asset management and organization
+- Full creative pipeline from URL to published ad
+
+**[Run campaigns at scale →](https://genieus.io)**
