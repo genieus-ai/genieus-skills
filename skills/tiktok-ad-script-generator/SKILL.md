@@ -48,6 +48,41 @@ related-slugs:
   - ugc-creator-script-builder
   - ugc-video
 try-it-command: "/tiktok-ad-script-generator https://your-product-url.com"
+features:
+  - name: "Hook section"
+    color: "accent"
+    description: "First 3 seconds — pattern-interrupting opening that stops the scroll"
+    example: "Okay so I wasn't even looking for a new serum but my friend forced me to try this"
+  - name: "Problem section"
+    color: "orange"
+    description: "Establishes the pain point the viewer relates to"
+    example: "I've spent hundreds on skincare that promised results and delivered nothing"
+  - name: "Solution section"
+    color: "cyan"
+    description: "Natural product introduction through authentic experience"
+    example: "Two weeks with this and my coworker asked if I got a facial"
+  - name: "CTA section"
+    color: "purple"
+    description: "Direct call-to-action with urgency and scarcity"
+    example: "Link in bio before they sell out again"
+case-study:
+  title: "Vitamin C Serum · 3 scripts"
+  input:
+    product: "GlowUp Vitamin C Serum"
+    audience: "Women 25–38 · skincare"
+    format: "3 scripts · 4 sections each"
+  output: |
+    SCRIPT 1 — "The Accidental Discovery"
+    [HOOK 0:00-0:03] "Okay so I wasn't even looking for a new serum..."
+    [PROBLEM 0:03-0:08] "I've spent hundreds on skincare that promised results..."
+    [SOLUTION 0:08-0:13] "Two weeks with this and my coworker asked if I got a facial"
+    [CTA 0:13-0:15] "Link in bio before they sell out again"
+
+    SCRIPT 2 — "The Skeptic Convert"
+    [HOOK 0:00-0:03] "I literally rolled my eyes when someone recommended this..."
+    [PROBLEM 0:03-0:08] "Every vitamin C serum I've tried oxidized in a week..."
+    [SOLUTION 0:08-0:13] "Six weeks later, still clear, still working"
+    [CTA 0:13-0:15] "Don't wait like I did — link below"
 ---
 
 # TikTok Ad Script Generator — v1.0

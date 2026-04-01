@@ -49,6 +49,32 @@ related-slugs:
   - generate-image
   - ugc-video
 try-it-command: "/generate-video --prompt 'your video description' --model veo-3.1-generate-preview"
+features:
+  - name: "Text-to-video"
+    color: "accent"
+    description: "Create video from text descriptions with native audio"
+  - name: "Image-to-video"
+    color: "cyan"
+    description: "Animate a starting frame image with motion guided by your prompt"
+  - name: "Multi-model"
+    color: "orange"
+    description: "Choose between Veo 3.1 (quality) and Kling 3.0 (speed, longer clips)"
+case-study:
+  title: "Product Demo · Veo 3.1"
+  input:
+    prompt: "Creator holds skincare product, speaks to camera"
+    model: "veo-3.1-generate-preview"
+    starting_image: "starting_frame.png"
+  output: |
+    ✓ Model: Veo 3.1 (standard)
+    ✓ Starting image: starting_frame.png (9:16)
+    ✓ Duration: 8s | Audio: native
+    ✓ Generation time: 87s
+    ✓ Output: videos/creator_shot.mp4 (12.4 MB)
+
+    Video shows creator naturally speaking while holding product,
+    warm indoor lighting, slight camera motion.
+    Audio: ambient room tone with natural speech cadence.
 ---
 
 # generate-video CLI

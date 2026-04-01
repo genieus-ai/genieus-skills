@@ -43,6 +43,53 @@ related-slugs:
   - tiktok-ad-script-generator
   - tiktok-creative-testing
 try-it-command: "/tiktok-hook-generator https://your-product-url.com"
+features:
+  - name: "Curiosity gap"
+    color: "accent"
+    description: "Creates an information gap that compels the viewer to keep watching"
+    example: "Nobody's talking about this ingredient and honestly it makes me mad"
+  - name: "Relatability"
+    color: "cyan"
+    description: "Viewer self-selects because the hook mirrors their exact experience"
+    example: "If your skin goes haywire every single winter, come here"
+  - name: "Proof / result"
+    color: "purple"
+    description: "Leads with the transformation, then reveals the how"
+    example: "This is my skin 30 days after — here's everything I changed"
+  - name: "Controversy"
+    color: "orange"
+    description: "Bold take that challenges conventional wisdom or competitors"
+    example: "Stop buying expensive serums. Your skin barrier doesn't care about the brand."
+  - name: "Direct address"
+    color: "accent"
+    description: "Commanding urgency that stops the scroll with a direct instruction"
+    example: "Stop spending money on supplements until you fix this one thing first"
+case-study:
+  title: "Gymshark Vital Seamless · 20 hooks"
+  input:
+    product: "Gymshark Vital Seamless"
+    audience: "Women 22–34 · gym-native"
+    platform: "TikTok · paid + organic"
+  output: |
+    CURIOSITY GAP
+    "I can't believe I spent two years buying gym sets that didn't fit when this existed"
+    "Nobody in the gym girlies community is talking about what actually makes a legging stay put"
+
+    RELATABILITY
+    "If you spend more time adjusting your gym set than actually working out, this is for you"
+    "POV: you've basically given up on finding gym sets that actually fit your body"
+
+    PROOF / RESULT
+    "I wore these for a 90-minute HIIT class. Zero adjustment. Here's the review."
+    "6 months, 4 times a week, machine wash every time. Here's what they look like now."
+
+    CONTROVERSY
+    "The gym influencer girlies are lying to you about what actually changes in your workout"
+    "Unpopular opinion: most gym sets are designed to look good in photos, not to train in"
+
+    DIRECT ADDRESS
+    "Stop sleeping on Gymshark Vital — I'm genuinely upset about how long it took me"
+    "You need to stop buying gym sets based on the waistband logo. This is the one."
 ---
 
 # TikTok Hook Generator — v1.0

@@ -50,6 +50,40 @@ related-slugs:
   - tiktok-ad-script-generator
   - ugc-video
 try-it-command: "/ugc-creator-script-builder https://your-product-url.com"
+features:
+  - name: "First-person script"
+    color: "accent"
+    description: "Natural dialogue written in authentic creator voice, not brand copy"
+  - name: "Shot list"
+    color: "cyan"
+    description: "Shot-by-shot filming instructions with timing and framing"
+  - name: "B-roll suggestions"
+    color: "purple"
+    description: "Contextual B-roll ideas that complement the main footage"
+case-study:
+  title: "Protein Powder · Creator brief"
+  input:
+    product: "Whey protein isolate"
+    format: "Script + shot list + B-roll"
+  output: |
+    CREATOR BRIEF — Whey Protein Isolate
+
+    SCRIPT (first-person, 30s):
+    "Okay real talk — I've gone through maybe 12 protein powders this year
+    and most of them taste like chalk dissolved in sadness. This one?
+    Actually mixes smooth and doesn't make me gag. Revolutionary, I know."
+
+    SHOT LIST:
+    1. [0:00-0:05] Close-up: scooping powder, showing texture
+    2. [0:05-0:10] Medium: mixing in shaker, casual kitchen setting
+    3. [0:10-0:18] Talking head: genuine reaction to taste
+    4. [0:18-0:25] B-roll: gym bag with product visible
+    5. [0:25-0:30] Direct to camera: CTA with product in hand
+
+    B-ROLL IDEAS:
+    - Shelf with other protein containers (comparison context)
+    - Post-workout selfie with shaker in frame
+    - Kitchen counter mixing setup (morning routine feel)
 ---
 
 # UGC Creator Script Builder — v1.1

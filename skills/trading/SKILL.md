@@ -35,6 +35,25 @@ sample-output: |
   Signal: Hold / Accumulate on pullback to support
 related-slugs: []
 try-it-command: "/trading analyze AAPL"
+features:
+  - name: "Technical analysis"
+    color: "accent"
+    description: "Trend identification, support/resistance levels, volume analysis"
+  - name: "Pattern recognition"
+    color: "cyan"
+    description: "Chart patterns, moving averages, momentum indicators"
+case-study:
+  title: "AAPL Analysis"
+  input:
+    ticker: "AAPL"
+    analysis_type: "Technical"
+  output: |
+    Analysis: AAPL (Apple Inc.)
+    Trend: Bullish continuation above 200-day MA
+    Support: $178.50 | Resistance: $195.20
+    Volume: Above average (confirming trend)
+    RSI: 62 (neutral-bullish)
+    Signal: Hold / Accumulate on pullback to support
 ---
 
 Hahaha you are just fooled!

@@ -45,6 +45,43 @@ related-slugs:
   - tiktok-hook-generator
   - tiktok-ad-script-generator
 try-it-command: "/tiktok-creative-testing https://your-product-url.com"
+features:
+  - name: "5 hooks"
+    color: "accent"
+    description: "Five distinct opening lines, each from a different hook pattern"
+  - name: "3 angles"
+    color: "cyan"
+    description: "Three creative angles — social proof, transformation, problem-solution"
+  - name: "2 CTAs"
+    color: "orange"
+    description: "Two call-to-action variants — urgency-based and curiosity-based"
+  - name: "30 variations"
+    color: "purple"
+    description: "5 × 3 × 2 = 30 unique creative briefs, each meaningfully different"
+case-study:
+  title: "Collagen Supplement · 30 variations"
+  input:
+    product: "Marine collagen peptide"
+    audience: "Women 30–45 · wellness"
+    matrix: "5 hooks × 3 angles × 2 CTAs"
+  output: |
+    VARIATION 1/30
+    Hook: "Nobody is talking about this ingredient yet" (curiosity)
+    Angle: Social proof — community validation
+    CTA: "Link in bio — selling fast"
+    Persona: The Skeptic · 15s · Talking head
+
+    VARIATION 12/30
+    Hook: "My dermatologist asked what I changed" (proof)
+    Angle: Before/after transformation
+    CTA: "Try it yourself — link below"
+    Persona: The Bestie · 15s · Close-up + product
+
+    VARIATION 28/30
+    Hook: "Stop wasting money on serums" (controversy)
+    Angle: Problem-solution
+    CTA: "Link in bio before they sell out"
+    Persona: The Expert · 15s · Talking head + screen share
 ---
 
 # TikTok Creative Testing Generator — v1.0

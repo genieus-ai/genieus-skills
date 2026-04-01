@@ -48,6 +48,32 @@ related-slugs:
   - generate-video
   - ugc-video
 try-it-command: "/generate-image --prompt 'product photo of [your product]' --variants 4"
+features:
+  - name: "Text-to-image"
+    color: "accent"
+    description: "Generate product photos from text descriptions alone"
+  - name: "Reference editing"
+    color: "cyan"
+    description: "Use your own product photos as style and composition guides"
+  - name: "Multi-variant"
+    color: "purple"
+    description: "Generate up to 4 unique variants from a single prompt"
+case-study:
+  title: "Coffee Mug · 4 variants"
+  input:
+    prompt: "Ceramic coffee mug on concrete surface, studio lighting"
+    model: "gemini-3-pro-image-preview"
+    variants: "4"
+  output: |
+    ✓ Generated 4 product photo variants (1:1, 2K)
+    Output:
+      images/mug_1.png — Clean studio, white background, soft shadow
+      images/mug_2.png — Lifestyle, wooden desk with notebook
+      images/mug_3.png — Overhead flat lay with coffee beans
+      images/mug_4.png — Hand holding mug, morning light through window
+
+    Generation time: 14s
+    Model: gemini-3-pro-image-preview
 ---
 
 # generate-image CLI

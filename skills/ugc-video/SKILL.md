@@ -56,6 +56,35 @@ related-slugs:
   - tiktok-hook-generator
   - tiktok-ad-script-generator
 try-it-command: "/ugc-video https://your-product-url.com"
+features:
+  - name: "Product analysis"
+    color: "accent"
+    description: "Scrapes product URL, extracts key selling points and audience signals"
+  - name: "Topic generation"
+    color: "cyan"
+    description: "Generates 4 creative topics with narrative arcs — you pick one"
+  - name: "Image variants"
+    color: "purple"
+    description: "4 distinct starting frame images with product visibility"
+  - name: "Video render"
+    color: "orange"
+    description: "Optional 15s Kling video with arc-aware motion prompts"
+case-study:
+  title: "Skincare Serum · Full pipeline"
+  input:
+    product: "https://example.com/vitamin-c-serum"
+    pipeline: "URL → topics → images → video"
+  output: |
+    ✓ Product analyzed: "GlowUp Vitamin C Serum"
+    ✓ 4 topics generated — selected: "The 2-week transformation"
+    ✓ Creative direction: Skeptic-to-believer arc, talking head format
+    ✓ 4 starting frame variants generated (9:16)
+      - Variant 1: Creator holding bottle, eye-level, natural light
+      - Variant 2: Mid-gesture, product at chest height
+      - Variant 3: Over-shoulder depth, product in foreground
+      - Variant 4: Low angle, product prominent
+    ✓ Shot list: Hook (0-3s) → Problem (3-8s) → Proof (8-12s) → CTA (12-15s)
+    ✓ 15s Kling video rendered — ready for TikTok
 ---
 
 # UGC Video Generator — v5.2

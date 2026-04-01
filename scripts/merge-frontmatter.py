@@ -25,6 +25,7 @@ DISPLAY_FIELDS = {
     "keywords", "stats", "faq", "install",
     "display-name", "display-description", "sample-output",
     "related-slugs", "try-it-command",
+    "features", "case-study",
 }
 
 
