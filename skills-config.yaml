@@ -1,0 +1,38 @@
+hero:
+  eyebrow: "Free · No signup · 30 seconds to install"
+  headline:
+    dim: "create high-performing"
+    accent: "TikTok ads"
+    white: "in seconds."
+  subtitle: "Free AI skills for Claude. Generate hooks, scripts, 30 ad variations, and creator-style videos — from a URL or a single sentence. No account. No setup. Just results."
+  hint: "{count} free skills · Open source · Works with Claude.ai and Claude Code"
+
+scale:
+  headline: "Not one creative."
+  headline_accent: "Thirty."
+  description: "The real advantage isn't generating a video — it's generating 30 testable variations from one product in one session. That's the difference between guessing what works and knowing."
+  featured_skill: "tiktok-creative-testing"
+
+pipeline:
+  note: "Each skill is standalone but designed to chain. Run tiktok-hook-generator first and its output feeds directly into tiktok-ad-script-generator as a warm start. Scripts feed into tiktok-creative-testing to generate 30 variations. Use ugc-video to skip straight from a URL to a full video in one run."
+
+testimonials:
+  - quote: "Went from product URL to a TikTok-ready script, image frames, and a shot list in under 10 minutes. Showed my creative team and they asked what agency we hired."
+    highlight: "under 10 minutes"
+    author: "DTC founder"
+    company: "skincare brand"
+  - quote: "The warm start between hook-generator and script-generator is the thing. I run the hooks first, pick the 3 that feel right, and the scripts come out already in-voice. No brief needed."
+    author: "Performance marketer"
+    company: "e-commerce agency"
+  - quote: "We use ugc-video as the first step for every new client onboarding. 30 minutes after getting the URL we have 4 image variants and a full creative direction to show them."
+    highlight: "30 minutes"
+    author: "Creative director"
+    company: "UGC agency"
+
+bottom_cta:
+  headline: "Start generating."
+  headline_accent: "It's free."
+  description: "Install any skill in 30 seconds. No account, no card, no setup. Works directly inside Claude.ai or Claude Code."
+  primary_label: "Browse all skills →"
+  ghost_label: "Try Genieus Pro — all skills in one workspace ↗"
+  ghost_url: "https://genieus.io"
